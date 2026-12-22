@@ -1,20 +1,20 @@
 # Arithmetic Fourier spectra of finite abelian groups: rigidity, universality and Pascal rings
 
-**Ali Reza Motavalli** · Independent researcher · Version 2 · 22 December 2026
+**Ali Reza Motavalli** · Independent researcher · Version 3 · 22 December 2026
 
 [Read the preprint](arithmetic_fourier_spectra.pdf) · [Download the Lean project, checks and source](arithmetic_fourier_spectra_supplement.zip)
 
 ## Citation
 
-Motavalli, Ali Reza (2026). *Arithmetic Fourier spectra of finite abelian groups: rigidity, universality and Pascal rings* (v2). Zenodo. [https://doi.org/10.5281/zenodo.25511812](https://doi.org/10.5281/zenodo.25511812)
+Motavalli, Ali Reza (2026). *Arithmetic Fourier spectra of finite abelian groups: rigidity, universality and Pascal rings* (v3). Zenodo. [https://doi.org/10.5281/zenodo.25512211](https://doi.org/10.5281/zenodo.25512211)
 
-[Zenodo record and archived files](https://zenodo.org/records/25511812) · [All versions](https://doi.org/10.5281/zenodo.25510677)
+[Zenodo record and archived files](https://zenodo.org/records/25512211) · [All versions](https://doi.org/10.5281/zenodo.25510677)
 
-[Version 1](https://zenodo.org/records/25510678) remains available.
+Earlier records remain available for [v1](https://zenodo.org/records/25510678) and [v2](https://zenodo.org/records/25511812).
 
-## What changed in v2
+## What changed in v3
 
-The new proofs establish the subring assertion in Question 3.27 by convolution and the joint approximation theorem by separating signed measures on disjoint translates of the integers. Section 5.8 gives the underlying separation theorem for a general family of smooth functions.
+Lean now proves the full lattice equality in Theorem 3.1. Section 8.3 reconstructs the twisted columns from the original congruences. The normalized Taylor matrix reduces to a block triangular matrix with signed Vandermonde blocks. A Bézout argument returns the expansion to the integral cyclotomic order.
 
 ## Results
 
@@ -29,13 +29,14 @@ The manuscript includes an example of two groups of order 2^71 with three matchi
 
 ## Verification and status
 
-This is a research preprint. It has not been peer reviewed. No claim of historical priority is made. Section 8 specifies the formal scope. The answer to Question 3.27 and Theorem 5.1 are proved end to end for the explicit lattices and digit spectra. The stronger lattice identity in Theorem 3.1 and the initial Smith calculations remain written results.
+This is a research preprint. It has not been peer reviewed. No claim of historical priority is made. Section 8 specifies the formal scope. Theorems 3.1 and 5.1 and the answer to Question 3.27 are proved end to end for the explicit lattices and digit spectra. The initial Smith calculations and the simultaneous diagonalization in Theorem 3.2 remain written results.
 
+* `KWCyclo.theorem_3_1` in `KWIdentification.lean` proves the exact equality with the finite integral span and unital closure for every cutoff. See `KWCyclo.second_eq_pascal` for the equality alone.
 * `KWCyclo.question_3_27` in `KWGlobal.lean` gives a unital subring of the first Pascal ring with exactly the specified congruences.
 * `ArithmeticFourier.rapid_separation` in `FullSeparation.lean` gives Theorem 5.6.
 * `ArithmeticFourier.joint_with_invariants` in `Universality.lean` includes the derivatives, common extensions, group invariants, and both moment conditions. The older `joint_approximation` is a separate conditional result.
 
-The supplement includes 56 Lean modules, pinned dependencies, an axiom report on 62 declarations, kernel replay logs, exact Python checks and the LaTeX source. Unzip it and follow the enclosed reproduction guide.
+The supplement includes 64 Lean modules, pinned dependencies, an axiom report on 80 declarations, kernel replay logs, exact Python checks and the LaTeX source. Unzip it and follow the enclosed reproduction guide.
 
 ## Use of AI tools
 
