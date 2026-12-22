@@ -4,6 +4,12 @@
 
 [Read the preprint](arithmetic_fourier_spectra.pdf) · [Download the Lean project, checks and source](arithmetic_fourier_spectra_supplement.zip)
 
+## Citation
+
+Motavalli, Ali Reza (2026). *Arithmetic Fourier spectra of finite abelian groups: rigidity, universality and Pascal rings* (v1). Zenodo. [https://doi.org/10.5281/zenodo.25510678](https://doi.org/10.5281/zenodo.25510678)
+
+[Zenodo record and archived files](https://zenodo.org/records/25510678) · [All versions](https://doi.org/10.5281/zenodo.25510677)
+
 ## Results
 
 The character table of a finite abelian group has equal complex singular values. At a prime above a divisor of the group order, its elementary divisors carry additional information.
