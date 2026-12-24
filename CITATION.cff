@@ -1,24 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite the preprint if you use the paper or its accompanying code."
+message: "If you use this preprint, please cite this version."
 title: "Arithmetic Fourier spectra of finite abelian groups: rigidity, universality and Pascal rings"
+type: article
 authors:
   - family-names: Motavalli
     given-names: Ali Reza
-version: "v4"
-date-released: 2026-12-22
-license: CC-BY-4.0
+version: 5.0.0
+date-released: 2026-12-24
+url: "https://github.com/alirezmota-zo/arithmetic-fourier-spectra/releases/tag/v5.0.0"
 repository-code: "https://github.com/alirezmota-zo/arithmetic-fourier-spectra"
-url: "https://zenodo.org/records/25512657"
-doi: "10.5281/zenodo.25512657"
-preferred-citation:
-  type: generic
-  title: "Arithmetic Fourier spectra of finite abelian groups: rigidity, universality and Pascal rings"
-  authors:
-    - family-names: Motavalli
-      given-names: Ali Reza
-  year: 2026
-  version: "v4"
-  publisher:
-    name: Zenodo
-  doi: "10.5281/zenodo.25512657"
-  url: "https://zenodo.org/records/25512657"
+license: CC-BY-4.0

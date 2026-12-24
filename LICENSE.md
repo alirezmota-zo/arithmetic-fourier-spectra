@@ -1,10 +1,1 @@
-Arithmetic Fourier spectra of finite abelian groups
-Copyright (c) 2026 Ali Reza Motavalli
-
-The manuscript and the original supplementary material are licensed under the
-Creative Commons Attribution 4.0 International licence (CC BY 4.0).
-
-https://creativecommons.org/licenses/by/4.0/
-https://creativecommons.org/licenses/by/4.0/legalcode
-
-Third-party dependencies retain their respective licences.
+The original manuscript, accompanying original Lean and Python source and documentation are proposed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ . Attribution: Ali Reza Motavalli; AI-assisted contributions are disclosed in the manuscript. Third-party cited literature and independently distributed Lean/Mathlib dependencies retain their own terms; no third-party library code or executable toolchain is bundled. Historical archive material retains its original licence. This is an unrefereed preprint, not a warranty of correctness or novelty.
