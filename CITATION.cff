@@ -5,8 +5,7 @@ type: article
 authors:
   - family-names: Motavalli
     given-names: Ali Reza
-version: 5.0.0
-date-released: 2026-12-24
-url: "https://github.com/alirezmota-zo/arithmetic-fourier-spectra/releases/tag/v5.0.0"
+date-released: 2026-12-26
+url: "https://github.com/alirezmota-zo/arithmetic-fourier-spectra"
 repository-code: "https://github.com/alirezmota-zo/arithmetic-fourier-spectra"
 license: CC-BY-4.0
